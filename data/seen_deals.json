@@ -287,11 +287,11 @@
     "updated_at": "2026-11-22T17:45:06.724178+00:00"
   },
   "mydealz:black-week-sale-zb-converse-sneaker-fur-999eur-fila-hoodie-fur-999eur-puma-boxershorts-6er-fur-1899eur-urban-boots-fur-1199eur-495eur-vsk-2879564": {
-    "title": "BLACK WEEK SALE z.B. Converse Sneaker für 9.99€, FILA Hoodie für 9.99€, Puma Boxershorts 6er für 18.99€, Urban Boots für 9.99€ + 4.95€ VSK",
-    "last_price": 9.99,
-    "last_discount_pct": 83.6,
+    "title": "BLACK WEEK SALE z.B. Converse Sneaker für 8.99€, FILA Hoodie für 8.99€, Puma Boxershorts 6er für 17.09€, Urban Boots für 8.99€ + 4.95€ VSK",
+    "last_price": 8.99,
+    "last_discount_pct": 74.3,
     "url": "https://www.mydealz.de/deals/black-week-sale-zb-converse-sneaker-fur-999eur-fila-hoodie-fur-999eur-puma-boxershorts-6er-fur-1899eur-urban-boots-fur-1199eur-495eur-vsk-2879564",
-    "updated_at": "2026-11-27T14:48:59.904745+00:00"
+    "updated_at": "2026-11-30T22:56:35.021156+00:00"
   },
   "mydealz:galeria-members-30-black-shopping-auf-fashion-schuhe-kleinlederware-accessoires-handtaschen-2879262": {
     "title": "[GALERIA Members] 30% Black Shopping auf Fashion, Schuhe, Kleinlederware, Accessoires, Handtaschen",
@@ -544,5 +544,19 @@
     "last_discount_pct": 51.5,
     "url": "https://www.mydealz.de/deals/tommy-hilfiger-sammeldeal-tommy-jeans-straight-jeans-tommy-jeans-terry-hoody-tommy-hilfiger-quarter-zip-sweatshirt-2851173",
     "updated_at": "2026-11-30T09:45:20.357906+00:00"
+  },
+  "mydealz:new-balance-numeric-480-sneaker-oxford-blue-white-un480bbg-gr-42-425-45-455-ab-150eur-3450eur-2885952": {
+    "title": "[Bonkers] New Balance Numeric 480 Sneaker \"White / Black\" (NM480SWG, Gr. 41.5–46.5) für 60,00€ inkl. VSK (ab 150€: 55,00€, PVG 103,91€)",
+    "last_price": 60.0,
+    "last_discount_pct": 42.3,
+    "url": "https://www.mydealz.de/deals/new-balance-numeric-480-sneaker-oxford-blue-white-un480bbg-gr-42-425-45-455-ab-150eur-3450eur-2885952",
+    "updated_at": "2026-11-30T22:56:32.251448+00:00"
+  },
+  "mydealz:other-stories-bis-zu-40-rabatt-auf-ausgewahlte-styles-cyber-monday-cardigans-jacken-stiefel-2885942": {
+    "title": "& other stories: Bis zu 40 % Rabatt auf ausgewählte Styles | Cyber Monday | Cardigans, Jacken, Stiefel, Mäntel etc., z. B. Strickjacke",
+    "last_price": 51.0,
+    "last_discount_pct": 40.0,
+    "url": "https://www.mydealz.de/deals/other-stories-bis-zu-40-rabatt-auf-ausgewahlte-styles-cyber-monday-cardigans-jacken-stiefel-2885942",
+    "updated_at": "2026-11-30T22:56:33.809703+00:00"
   }
 }
