@@ -490,25 +490,25 @@
     "updated_at": "2026-11-29T02:21:31.877607+00:00"
   },
   "mydealz:asics-gel-1130-clay-grey-pure-silver-1201a256-026-gr-42-46-2er-6250eur-ab-150eur-kombi-6000eur-gel-nyc-rgd-ab-7680eur-2885512": {
-    "title": "Asics GEL-1130 \"Clay Grey / Pure Silver\" (1201A256-026, Gr. 42–46) [2er: 62,50€ / ab 150€ Kombi: 60,00€] + GEL-NYC RGD (ab 76,80€)",
+    "title": "Asics GEL-1130 Sneaker / Laufschuh \"Clay Grey\" (1201A256-026, Gr. 36–44.5) [2er: 62,50€ / ab 150€: 60,00€] + GEL-NYC RGD (ab 76,80€)",
     "last_price": 62.5,
-    "last_discount_pct": 36.9,
+    "last_discount_pct": 51.2,
     "url": "https://www.mydealz.de/deals/asics-gel-1130-clay-grey-pure-silver-1201a256-026-gr-42-46-2er-6250eur-ab-150eur-kombi-6000eur-gel-nyc-rgd-ab-7680eur-2885512",
-    "updated_at": "2026-11-29T18:54:34.484476+00:00"
+    "updated_at": "2026-11-30T01:02:20.752670+00:00"
   },
   "mydealz:new-balance-gator-run-dry-lime-mosaic-green-ugtr5t9-gr-395-465-im-70eur-kombi-warenkorb-3710eur-sale-30-extra-2885472": {
-    "title": "New Balance Gator Run Dry Lime / Mosaic Green (UGTR5T9, Gr. 39.5–46.5) [im 70€-Kombi-Warenkorb: 37,10€] – Sale + 30% Extra",
-    "last_price": 70.0,
-    "last_discount_pct": 30.0,
+    "title": "New Balance Gator Run Sneaker \"Dry Lime\" (UGTR5T9, Gr. 39.5–46.5) [Einzel: 42,05€ / ab 70€: 37,10€] mit Code BLACK30",
+    "last_price": 42.05,
+    "last_discount_pct": 37.2,
     "url": "https://www.mydealz.de/deals/new-balance-gator-run-dry-lime-mosaic-green-ugtr5t9-gr-395-465-im-70eur-kombi-warenkorb-3710eur-sale-30-extra-2885472",
-    "updated_at": "2026-11-29T18:54:35.726262+00:00"
+    "updated_at": "2026-11-30T01:02:22.223425+00:00"
   },
   "mydealz:new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464": {
-    "title": "New Balance 1906L Loafer (Silver U1906LAE & Black U19068G9, Gr. 43–45.5) [2er-Kombi: 49,90€ / ab 150€: 47,40€] + NB Sale",
+    "title": "New Balance 1906L Loafer-Sneaker (U1906LAE & U19068G9, Gr. 44–45.5) [2er: 49,90€ / ab 150€: 47,40€] bei Bonkers",
     "last_price": 49.9,
-    "last_discount_pct": 43.9,
+    "last_discount_pct": 58.1,
     "url": "https://www.mydealz.de/deals/new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464",
-    "updated_at": "2026-11-29T18:54:37.014297+00:00"
+    "updated_at": "2026-11-30T01:02:23.755926+00:00"
   },
   "mydealz:amazonfr-levis-511-slim-fit-herren-jeans-farbe-throttle-viele-grossen-fur-3550eur-inkl-versand-pvg-5354eur-2885470": {
     "title": "[Amazon.fr] Levi's 511 Slim Fit Herren Jeans (Farbe: Throttle, viele Größen) für 35,50€ inkl. Versand (PVG: 53,54€)",
@@ -516,5 +516,12 @@
     "last_discount_pct": 33.7,
     "url": "https://www.mydealz.de/deals/amazonfr-levis-511-slim-fit-herren-jeans-farbe-throttle-viele-grossen-fur-3550eur-inkl-versand-pvg-5354eur-2885470",
     "updated_at": "2026-11-29T18:54:38.238078+00:00"
+  },
+  "mydealz:samsung-9100-pro-nvme-m2-ssd-1-tb-pcie-50-14700-mbs-lesen-13300-mbs-schreiben-festplatte-fur-gaming-5-tcb-2885661": {
+    "title": "Samsung 9100 PRO NVMe M.2 SSD, 1 TB, PCIe 5.0, 14.700 MB/s Lesen, 13.300 MB/s Schreiben, Festplatte für Gaming (5% TCB)",
+    "last_price": 184.99,
+    "last_discount_pct": 49.0,
+    "url": "https://www.mydealz.de/deals/samsung-9100-pro-nvme-m2-ssd-1-tb-pcie-50-14700-mbs-lesen-13300-mbs-schreiben-festplatte-fur-gaming-5-tcb-2885661",
+    "updated_at": "2026-11-30T01:02:17.311031+00:00"
   }
 }
