@@ -656,5 +656,19 @@
     "last_discount_pct": 29.4,
     "url": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-16gb-ram-4tb-ssd-space-schwarz-fur-271900-eur-edu-263743-eur-2889985",
     "updated_at": "2026-12-06T02:41:51.501999+00:00"
+  },
+  "mydealz:puma-30-25-20-2890147": {
+    "title": "PUMA -30% / -25% / -20%",
+    "last_price": null,
+    "last_discount_pct": 30.0,
+    "url": "https://www.mydealz.de/deals/puma-30-25-20-2890147",
+    "updated_at": "2026-12-06T10:55:13.405659+00:00"
+  },
+  "mydealz:adidas-damen-laufschuhe-response-runner-2-fur-2199eur-399eur-vsk-grossen-37-bis-48-2890105": {
+    "title": "Adidas Damen Laufschuhe Response Runner 2 für 21,99€ + 3,99€ VSK (Größen 37⅓ bis 48⅔)",
+    "last_price": 21.99,
+    "last_discount_pct": 45.0,
+    "url": "https://www.mydealz.de/deals/adidas-damen-laufschuhe-response-runner-2-fur-2199eur-399eur-vsk-grossen-37-bis-48-2890105",
+    "updated_at": "2026-12-06T10:55:14.984799+00:00"
   }
 }
