@@ -642,5 +642,19 @@
     "last_discount_pct": 39.0,
     "url": "https://www.mydealz.de/deals/adidas-herren-laufschuhe-duramo-rc2-fur-2499eur-399eur-vsk-grossen-42-bis-45-2889782",
     "updated_at": "2026-12-05T21:31:45.499929+00:00"
+  },
+  "mydealz:apple-macbook-pro-14-m5-24gb-ram-4tb-ssd-silber-fur-292900-eur-edu-284113-eur-2889987": {
+    "title": "Apple MacBook Pro 14\" M5 (24GB RAM, 4TB SSD) Silber für 2.929,00 € (EDU: 2.841,13 €)",
+    "last_price": 2929.0,
+    "last_discount_pct": 28.0,
+    "url": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-24gb-ram-4tb-ssd-silber-fur-292900-eur-edu-284113-eur-2889987",
+    "updated_at": "2026-12-06T02:41:50.030564+00:00"
+  },
+  "mydealz:apple-macbook-pro-14-m5-16gb-ram-4tb-ssd-space-schwarz-fur-271900-eur-edu-263743-eur-2889985": {
+    "title": "Apple MacBook Pro 14\" M5 (16GB RAM, 4TB SSD) Space Schwarz für 2.719,00 € (EDU: 2.637,43 €)",
+    "last_price": 2719.0,
+    "last_discount_pct": 29.4,
+    "url": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-16gb-ram-4tb-ssd-space-schwarz-fur-271900-eur-edu-263743-eur-2889985",
+    "updated_at": "2026-12-06T02:41:51.501999+00:00"
   }
 }
